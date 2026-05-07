@@ -390,6 +390,11 @@ function PrizeWheel({
               fontFamily: 'Inter, system-ui, sans-serif',
               textShadow: `0 0 12px ${accent}, 0 2px 0 #00000044`,
               userSelect: 'none',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              padding: 0,
+              lineHeight: 1,
             }}
           >
             {centerLabel}

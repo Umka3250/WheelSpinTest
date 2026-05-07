@@ -237,7 +237,7 @@ function WinnerPopup({ open, onClaim, onClose, accent }) {
         maxHeight: '88%',
         overflow: 'auto',
       }}>
-        <button className="wp-close-x" onClick={onClose} aria-label="Close">×</button>
+
 
         <div style={{
           fontSize: 'clamp(48px, 9vmin, 72px)', lineHeight: 1,
@@ -335,7 +335,7 @@ function App() {
   const frameHeight = Math.round(frameWidth / frameAspect);
   const wheelSize = Math.round(frameWidth * 0.50);
   const holeX = 50;
-  const holeY = 49;
+  const holeY = 48.6;
 
   const handleResult = () => {
     setTimeout(() => setShowWinner(true), 900);
