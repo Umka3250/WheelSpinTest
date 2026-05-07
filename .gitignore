@@ -1,0 +1,5 @@
+.chrome-qa/
+.edge-qa/
+.tmp/
+*.tmp
+*.dmp
